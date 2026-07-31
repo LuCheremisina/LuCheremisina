@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Lyubov Cheremisina 👋
 
-<!--
-**LuCheremisina/LuCheremisina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **MCP-CHEREMISINA**
 
-Here are some ideas to get you started:
+I build AI-native infrastructure for marketing teams, combining AI agents, MCP, analytics and automation into production-ready solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Main Projects
+
+### MCP-CHEREMISINA
+
+Self-hosted MCP platform for AI assistants.
+
+Includes:
+
+- MCP Gateway
+- AI Skills
+- Marketing Connectors
+- Analytics
+- AI Workflows
+
+---
+
+## 🧠 Tech Stack
+
+- MCP
+- AI Agents
+- Python
+- FastAPI
+- Docker
+- PostgreSQL
+- GitHub Actions
+- n8n
+- ChatGPT
+- Claude
+
+---
+
+## 🌐 Website
+
+https://cheremisina.ru
+
+## 💬 Telegram
+
+https://t.me/lu_and_antony
+
+---
+
+## 📌 Current Focus
+
+- MCP Platform
+- AI Skills
+- Marketing Automation
+- AI Analytics
+- Open Source
